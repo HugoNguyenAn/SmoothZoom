@@ -1,28 +1,45 @@
 # SmoothZoom
 
-**A screen magnifier for Windows, controlled with your touchpad or mouse.**
+### Smooth screen magnification with your touchpad or mouse on Windows
 
-[Tiếng Việt](README.md) · [English](README.en.md) · [Latest download](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest) · [License](LICENSE.txt)
+[![Windows 10/11](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D4?logo=windows)](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Latest%20release-107C10)](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest)
+[![License](https://img.shields.io/badge/License-Proprietary%20Freeware-blue)](LICENSE.txt)
 
-SmoothZoom makes small text and details easier to see while reading, working, or presenting. Choose which apps accept pinch gestures, tune how zoom feels, and optionally keep the taskbar at its normal size.
+[Tiếng Việt](README.md) · [English](README.en.md) · [Download SmoothZoom](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest)
 
-| Feature | How to use it |
+**SmoothZoom** magnifies text, images, and interface details while you read, present, or work on Windows. Zoom with a two-finger touchpad pinch or hold `Alt` and scroll. Control Center lets you choose which apps accept pinch and tune the movement to suit you.
+
+## Highlights
+
+- **Touchpad pinch and Alt + scroll** for quick zoom control.
+- **Per-app selection** with search, a list of open apps, and a tool to pick a window directly.
+- **Flexible zoom modes** including system-wide zoom and an option to keep the taskbar at its normal size.
+- **Adjustable motion** including pinch sensitivity, zoom smoothing, cursor panning, and edge panning.
+- **Tray controls** for status, quick enable/disable, settings, and reset to 100%.
+- **Start with Windows** through a Control Center setting.
+
+## Download and start
+
+1. Download the **Windows x64** package from [Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest). SmoothZoom is intended for 64-bit Windows 10 and 11.
+2. Extract the **entire** ZIP into a folder and open `SmoothZoom.exe`.
+3. Open **Control Center** from the SmoothZoom tray icon.
+4. Use **App List** to choose where two-finger pinch works. Try pinch or hold `Alt` and scroll.
+
+| Gesture | Result |
 | --- | --- |
-| Zoom in and out | Pinch with two fingers or hold `Alt` and scroll. |
-| Per-app or system-wide | Select apps in Control Center or enable system-wide zoom. |
-| Adjustable feel | Tune pinch sensitivity, smoothing, cursor panning, and edge panning. |
-| Return to 100% | Press `Esc` or `Alt + 0` when the corresponding shortcut is enabled. |
+| Two-finger touchpad pinch | Zoom in or out in a selected app |
+| `Alt` + mouse wheel | Zoom in or out around the cursor |
+| `Esc` or `Alt + 0` | Return to 100% when the corresponding shortcut is enabled |
 
-## Install
+## Settings and updates
 
-1. Download the **Windows x64** ZIP from [GitHub Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases/latest). It is intended for 64-bit Windows 10 and 11.
-2. Extract the entire ZIP and open `SmoothZoom.exe`. The engine and runtime dependencies are included.
-3. Open **Control Center** from the SmoothZoom tray icon and choose which apps should respond to two-finger pinch.
+Control Center has **Overview**, **Speed & Edges**, **App List**, and **Advanced & System** pages. Adjust maximum zoom, sensitivity, panning speed, edge zones, and touchpad recognition thresholds.
 
-Before updating, quit SmoothZoom from its tray menu. Keep `config.ini` and `apps.txt` if you want to move your settings to the new folder.
+Before updating, quit SmoothZoom from the tray. Extract the new version into a folder. To carry over settings, copy `config.ini` and `apps.txt` from the old folder after the first run.
 
 ## Support and license
 
-When [reporting an issue](https://github.com/HugoNguyenAn/SmoothZoom/issues/new), include your SmoothZoom version, Windows version, touchpad model, and steps to reproduce the problem.
+To [report a bug](https://github.com/HugoNguyenAn/SmoothZoom/issues/new), include your Windows version, touchpad model, affected app, and steps to reproduce.
 
-SmoothZoom is proprietary freeware by **HugoNguyenAn**. Official builds are available through [GitHub Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases). See the [license terms](LICENSE.txt).
+SmoothZoom is **proprietary freeware** by HugoNguyenAn. See [LICENSE.txt](LICENSE.txt). Official builds are posted in [GitHub Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases).
