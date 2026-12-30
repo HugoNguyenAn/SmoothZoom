@@ -1,0 +1,6 @@
+﻿# Add one .exe name per line (case-insensitive) to enable two-finger pinch without Alt.
+# You can also manage this list from Control Center -> App List.
+# Example:
+# code.exe
+# cursor.exe
+# telegram.exe

@@ -1,0 +1,5 @@
+// Microsoft.Windows.CsWin32 source generator list (compile-time only, 0 runtime bloat).
+// Add Win32 API / struct / constant names here (one per line) for NEW or refactored P/Invoke
+// instead of hand-writing [DllImport] signatures. Existing DllImport files stay untouched.
+// Example:
+// SHOpenFolderAndSelectItems

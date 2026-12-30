@@ -1,0 +1,15 @@
+﻿__pycache__/
+*.pyc
+*.pyo
+bin/
+obj/
+*.user
+*.suo
+*.log
+*.zip
+SmoothZoom.exe
+.agents/
+.gemini/
+.graphifyignore
+graphify-out/
+AGENTS.md
