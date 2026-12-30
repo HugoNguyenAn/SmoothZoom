@@ -1,0 +1,33 @@
+SmoothZoom — Proprietary Freeware License
+Copyright © 2026 HugoNguyenAn. All rights reserved.
+
+TIẾNG VIỆT
+
+Bạn được tải, cài đặt và sử dụng miễn phí bản SmoothZoom chính thức, nguyên
+vẹn cho mục đích cá nhân, học tập và công việc hằng ngày. Quyền này không
+độc quyền, không chuyển nhượng và không cho phép cấp phép lại.
+
+Trừ khi HugoNguyenAn đồng ý bằng văn bản hoặc pháp luật hiện hành cho
+phép bất kể điều khoản này, bạn không được bán, đăng tải lại, phân phối lại,
+đóng gói lại, sửa đổi hay dịch ngược SmoothZoom. Bạn có thể chia sẻ liên
+kết đến bản phát hành chính thức.
+
+SmoothZoom được cung cấp theo hiện trạng, không kèm bảo đảm trong phạm vi
+pháp luật cho phép. Thành phần bên thứ ba tuân theo giấy phép riêng.
+
+ENGLISH
+
+You may download, install and use unmodified official SmoothZoom releases
+free of charge for personal, educational and everyday work purposes.
+This permission is non-exclusive, non-transferable and non-sublicensable.
+
+Unless HugoNguyenAn gives written permission or applicable law permits
+the activity despite this restriction, you may not sell, re-upload,
+redistribute, repackage, modify or reverse engineer SmoothZoom. You may
+share links to the official releases.
+
+SmoothZoom is provided as is, without warranties to the extent allowed
+by law. Third-party components remain subject to their own licenses.
+
+Official releases / Bản phát hành chính thức
+https://github.com/HugoNguyenAn/SmoothZoom/releases
