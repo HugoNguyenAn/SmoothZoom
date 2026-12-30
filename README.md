@@ -25,4 +25,4 @@ Khi cập nhật, thoát SmoothZoom trong khay hệ thống trước. Bạn có 
 
 Khi [báo lỗi](https://github.com/HugoNguyenAn/SmoothZoom/issues/new), ghi giúp phiên bản SmoothZoom, phiên bản Windows, mẫu touchpad và các bước gặp lỗi.
 
-SmoothZoom là phần mềm đóng miễn phí của **HugoNguyenAn**. Bản phát hành chính thức có tại [GitHub Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases). Xem [điều khoản sử dụng](LICENSE.txt).
+SmoothZoom là phần mềm miễn phí của **HugoNguyenAn**. Bản phát hành chính thức có tại [GitHub Releases](https://github.com/HugoNguyenAn/SmoothZoom/releases). Xem [điều khoản sử dụng](LICENSE.txt).
