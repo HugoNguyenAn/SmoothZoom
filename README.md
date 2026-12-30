@@ -113,30 +113,7 @@ SmoothZoom stores everything in two plain-text files right next to `SmoothZoom.e
 
 ---
 
-## Project Structure
 
-```text
-SmoothZoom/
-├── ui/
-│   ├── Program.cs              # Single-instance launcher & lifecycle manager
-│   ├── MainWindow.cs           # Windows 11 Fluent WPF Control Center
-│   ├── TrayApp.cs              # Resilient system tray icon & context menu
-│   ├── EngineClient.cs         # Localhost IPC client (127.0.0.1)
-│   ├── SmoothZoomConfig.cs     # config.ini / apps.txt loader & saver
-│   ├── ModernTheme.cs          # Light / Dark Fluent palette & styles
-│   ├── SmoothZoom.ico/.png     # App & tray icons (active / paused)
-│   ├── app.manifest            # Per-Monitor V2 DPI awareness
-│   └── build.ps1               # Zero-SDK build script using built-in csc.exe
-├── smooth_zoom.py              # Core magnification, One-Euro filter & touchpad engine
-├── taskbar_exclude_zoom.py     # Standalone WC_MAGNIFIER module (keep taskbar unzoomed)
-├── fluid_per_app.py            # Per-app gesture & window helper
-├── Start-SmoothZoom.bat        # Convenience launcher
-├── config.ini                  # Default settings template
-├── apps.txt                    # Default per-app pinch list
-├── SmoothZoom.csproj           # Optional .NET 8 C# WinForms engine project
-├── Program.cs / ZoomEngine.cs / TouchpadReader.cs / NativeMethods.cs
-├── LICENSE                     # MIT License
-└── SECURITY.md                 # Privacy & vulnerability reporting policy
 ```
 
 ---
